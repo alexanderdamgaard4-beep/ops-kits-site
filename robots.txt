@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alexanderdamgaard4-beep.github.io/ops-kits-site/sitemap.xml

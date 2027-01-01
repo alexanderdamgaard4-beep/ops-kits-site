@@ -1,0 +1,22 @@
+{
+  "brand": "AutoBB LLC",
+  "version": "4.0.0",
+  "updated_at": "2026-12-31",
+  "tagline": "Automated for You. Hands-Off for You.",
+  "checkout": {
+    "provider": "Cash App Business",
+    "cashtag": "$bgkbok",
+    "url": "https://cash.app/$bgkbok",
+    "note_instructions": "Include your delivery email and tier code (BUNDLE, PROBOT, or DWY) in the Cash App payment note."
+  },
+  "offers": [
+    {"code": "BUNDLE", "name": "5-Niche B2B Intake Kit Bundle", "price_usd": 99, "promo_price_usd": 79, "promo_label": "Track A Promo (BUNDLE)", "role": "headline"},
+    {"code": "PROBOT", "name": "Pro Bot Pack", "price_usd": 299, "upgrade_from_bundle_usd": 200, "role": "primary_upsell"},
+    {"code": "DWY", "name": "Done-With-You Setup", "price_usd": 499, "upgrade_from_bundle_usd": 400, "role": "profit_anchor"}
+  ],
+  "recurring_club": {"code": "CLUB", "name": "Monthly Update Club", "price_monthly_usd": 49, "billing": "month-to-month"},
+  "demoted_entry_tiers": [
+    {"code": "BASIC", "price_usd": 19, "visibility": "on_request"},
+    {"code": "PRO", "price_usd": 39, "visibility": "on_request"}
+  ]
+}
